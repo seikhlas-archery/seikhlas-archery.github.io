@@ -224,6 +224,56 @@ p, .lead {
   margin-bottom: 1rem;
 }
 
+/* --- COMPONENTS: STATS STRIP --- */
+.stats-strip {
+  border: var(--border-width) solid var(--black);
+  background: var(--white);
+}
+
+.stats-strip .stat-cell {
+  padding: 1.25rem 1.5rem;
+  border-right: var(--border-width) solid var(--black);
+}
+
+.stats-strip .stat-cell:last-child {
+  border-right: none;
+}
+
+.stats-strip .stat-cell.gold {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.stats-strip .stat-cell.dark {
+  background: var(--black);
+  color: var(--white);
+}
+
+.stats-strip .stat-label {
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.25rem;
+}
+
+.stats-strip .stat-value {
+  font-weight: 900;
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  line-height: 1;
+}
+
+/* Mobile tweak: stack cells cleanly if screen is very narrow */
+@media (max-width: 575.98px) {
+  .stats-strip .stat-cell {
+    border-right: none;
+    border-bottom: var(--border-width) solid var(--black);
+  }
+  .stats-strip .stat-cell:last-child {
+    border-bottom: none;
+  }
+}
+
 /* --- FOOTER --- */
 footer {
   background: var(--black);
